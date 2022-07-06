@@ -15,7 +15,7 @@ Install these extensions
 Clangd 14 has a known issue when recognizing headers, you could use an older version of clang or download the [snapshot release](https://github.com/clangd/clangd/releases).\
 If using the snapshot build change the `clangd.path` option in VSCode JSON settings to point toward the clangd binary.
 
-Get devkitPro headers to work properly with clangd
+**Configuring clangd properly**
 1. Open the command palette (CTRL+SHIFT+P)
 2. Open `clangd: Open user configuration file`
 3. Paste
