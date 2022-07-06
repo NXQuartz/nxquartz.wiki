@@ -11,3 +11,5 @@ Install these extensions
 * [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack)
 * [clangd](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd)
 
+Clangd 14 has a known issue when recognizing headers, you could use an older version of clang or download the [snapshot release](https://github.com/clangd/clangd/releases).
+If using the snapshot build change the `clangd.path` option in VSCode JSON settings to point toward the clangd binary.
