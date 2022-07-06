@@ -1,4 +1,3 @@
-# Quartz Development Guide
 This guide will teach you how to set up the development environment on Quartz.\
 This assumes you are using VSCode as your editor.
 
