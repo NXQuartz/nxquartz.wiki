@@ -30,3 +30,7 @@ CompileFlags:
   Remove: [-mtp=*]
 ```
 
+### Active Kit
+Change the cmake active kit to `devkitPro`
+## Write code
+Everything else is taken care of by the toolchain file and the configurations in `.vscode`.
